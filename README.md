@@ -68,3 +68,5 @@ Apps that pay you (USD or crypto) for sharing unused internet bandwidth — Hone
 ---
 
 *Source: [github.com/topics/passive-income](https://github.com/topics/passive-income) (179 repositories total — this list covers the highest-starred and most notable ones as of July 2026).*
+
+- [test-user/test-repo](https://github.com/test-user/test-repo) — This is a test entry to verify the function works.
